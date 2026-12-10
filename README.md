@@ -17,7 +17,7 @@
  
 <p align="center">
  
-<img src="https://i.imgur.com/SulODox.png" width="800">
+<img src="https://i.imgur.com/SulODox.png" width="600">
 
  <p align="center"
 
